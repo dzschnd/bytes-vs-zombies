@@ -1,0 +1,7 @@
+{
+  "files.associations": {
+    "draw.h": "c",
+    "stdlib.h": "c",
+    "termios.h": "c"
+  }
+}
